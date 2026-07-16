@@ -1,0 +1,25 @@
+{
+  "expo": {
+    "name": "HISTORIZ",
+    "slug": "historiz",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "dark",
+    "newArchEnabled": true,
+    "backgroundColor": "#2A1B3D",
+    "splash": {
+      "backgroundColor": "#2A1B3D",
+      "resizeMode": "contain"
+    },
+    "assetBundlePatterns": ["**/*"],
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "edgeToEdgeEnabled": true
+    },
+    "web": {
+      "bundler": "metro"
+    }
+  }
+}
